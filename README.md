@@ -33,19 +33,35 @@ Google hacking, also known as Google dorking, is a technique that involves using
 site: This operator allows you to search for pages that are within a specific website or domain. For example, "site:example.com" would search for pages that are on the example.com domain.
 Following searches for all the sites that is in the domain yahoo.com
 
+## Output :
+<img width="867" height="428" alt="image" src="https://github.com/user-attachments/assets/1853b1b0-351a-45dd-8f69-107261576185" />
+
 filetype: This operator allows you to search for files of a specific type. For example, "filetype:pdf" would search for all PDF files.
 Following searches for pdf file in the domain yahoo.com
 
+## Output :
+<img width="885" height="442" alt="image" src="https://github.com/user-attachments/assets/013bb3fc-f3fd-474d-9c98-a73311a6aad8" />
 
 
 intext: This operator allows you to search for pages that contain specific text within the body of the page. For example, "intext:password" would search for pages that contain the word "password" within the body of the page.
 
+## Output : 
+
+<img width="837" height="437" alt="image" src="https://github.com/user-attachments/assets/7745e33d-6b67-48ff-ae5c-5e742199a4d4" />
 
 inurl: This operator allows you to search for pages that contain specific text within the URL. For example, "inurl:admin" would search for pages that contain the word "admin" within the URL.
+## Output :
+<img width="902" height="457" alt="image" src="https://github.com/user-attachments/assets/7d2b7f27-6349-4ef5-982d-88c77b89e16d" />
 
 intitle: This operator allows you to search for pages that contain specific text within the title tag. For example, "intitle:index of" would search for pages that contain "index of" within the title tag.
 
+## Output :
+<img width="891" height="460" alt="image" src="https://github.com/user-attachments/assets/16af3d75-1dc7-47eb-af66-2d5b46c1ca8f" />
+
 link: This operator allows you to search for pages that link to a specific URL. For example, "link:example.com" would search for pages that link to the example.com domain.
+
+## Output :
+<img width="908" height="452" alt="image" src="https://github.com/user-attachments/assets/917e22dd-638a-430d-a065-cae534937347" />
 
 cache: This operator allows you to view the cached version of a page. For example, "cache:example.com" would show the cached version of the example.com website.
 
